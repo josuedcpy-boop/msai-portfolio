@@ -36,7 +36,7 @@ const AI_TIME_MS = 25000; // the visitor gets an answer, or the error message, w
 const FAILED_CHAT = "Something went wrong. Please try again.";
 
 // The exact answer to anything that is not about me, my work or my projects.
-const OFF_TOPIC = "I can only answer questions about me.";
+const OFF_TOPIC = "I can only answer questions about Josue.";
 
 // What the assistant knows: exactly THREE things, put together once, when the Worker starts,
 // from my own files: my page (index.html), my vision (knowledge/vision.md) and my voice
