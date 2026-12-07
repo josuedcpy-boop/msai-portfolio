@@ -20,6 +20,14 @@
   html.on-github [data-hide-on-github] { display: none !important; }
   .write-me { margin: -8px 0 20px; }
 
+  /* video at the very top: plays only when clicked, kept short so it does not push the page down */
+  .top-clip { margin: 0 0 28px; }
+  .top-clip video {
+    display: block; width: 100%; max-width: 568px; max-height: 320px;
+    border-radius: var(--r, 10px); background: #000;
+  }
+  .top-clip figcaption { margin-top: 8px; font-size: 14px; line-height: 1.4; color: var(--ink-soft, #4A4A4A); }
+
   /* contact form */
   .contact-form { max-width: 560px; }
   .contact-form .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
@@ -121,6 +129,15 @@
 </nav>
 
 <div class="wrap" id="top">
+
+  <figure class="top-clip">
+    <video controls preload="none" playsinline poster="my_clip-poster.jpg" width="640" height="360" aria-label="28-second video clip with subtitles">
+      <source src="my_clip.mp4" type="video/mp4">
+      Your browser cannot play this video.
+    </video>
+    <figcaption>Editing practice: 28 seconds of Priya Lakhani's TED talk on AI in education, cut and subtitled by me. The talk is hers.</figcaption>
+  </figure>
+
   <div class="cols">
 
     <!-- ================= LEFT RAIL ================= -->
